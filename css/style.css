@@ -4,6 +4,91 @@
     box-sizing: border-box;
 }
 
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Roboto:wght@300;400;700&display=swap');
+
 /* ------------------------------------ */
 /* WRITE YOUR CSS HERE :) */
 /* ------------------------------------ */
+
+/* ===============================
+   HEADER
+================================ */
+
+#main-header {
+    background-color: #1f2f3f;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+    border-bottom: 5px solid #ffffff;
+}
+
+#main-header h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+#main-header p {
+    font-weight: 300;
+}
+
+/* ===============================
+   NAVIGATION
+================================ */
+
+nav {
+    background-color: #444;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 12px 0;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 0.85rem;
+}
+
+
+
+
+/* ------------------------------------ */
+/* cuerpo:) */
+/* ------------------------------------ */
+body {
+    font-family: 'Roboto', sans-serif;
+}
+/* ------------------------------------ */
+/* encabezado */
+/* ------------------------------------ */
+
+h1, h2 {
+    font-family: 'Orbitron', sans-serif;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+nav ul {
+    list-style: none;
+    text-align: center;
+    padding: 10px 0;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
