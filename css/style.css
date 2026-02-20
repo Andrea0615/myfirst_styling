@@ -1,26 +1,37 @@
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+/* 
+   GOOGLE FONTS
+*/
 
-@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Roboto:wght@300;400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Roboto:wght@300;400;700&display=swa');
 
-/* ------------------------------------ */
-/* WRITE YOUR CSS HERE :) */
-/* ------------------------------------ */
+/*
+   BASE STYLES
+ */
 
-/* ===============================
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #dcdcdc;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* 
    HEADER
-================================ */
+*/
 
 #main-header {
     background-color: #1f2f3f;
     color: white;
     text-align: center;
-    padding: 50px 20px;
-    border-bottom: 5px solid #ffffff;
+    padding: 60px 20px;
+    border-bottom: 6px solid #ffffff;
 }
 
 #main-header h1 {
@@ -31,14 +42,16 @@
 
 #main-header p {
     font-weight: 300;
+    font-size: 0.9rem;
+    opacity: 0.85;
 }
 
-/* ===============================
+/* 
    NAVIGATION
-================================ */
+ */
 
 nav {
-    background-color: #444;
+    background-color: #4a4a4a;
     text-align: center;
 }
 
@@ -48,7 +61,7 @@ nav ul {
 }
 
 nav ul li {
-    display: inline-block;
+    display: inline-block;   
     margin: 0 20px;
 }
 
@@ -58,37 +71,109 @@ nav ul li a {
     font-size: 0.85rem;
 }
 
-
-
-
-/* ------------------------------------ */
-/* cuerpo:) */
-/* ------------------------------------ */
-body {
-    font-family: 'Roboto', sans-serif;
+nav ul li a:hover {
+    color: #00aaff;
 }
-/* ------------------------------------ */
-/* encabezado */
-/* ------------------------------------ */
 
-h1, h2 {
-    font-family: 'Orbitron', sans-serif;
-}
+/* 
+   CONTAINER
+*/
 
 .container {
     max-width: 900px;
-    margin: 0 auto;
-    padding: 20px;
+    margin: 40px auto;
+    padding: 0 20px;
 }
 
-nav ul {
-    list-style: none;
+/* 
+   SECTION HEADINGS
+ */
+
+h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #007acc;
+    padding-bottom: 5px;
+}
+
+h3 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+
+/* 
+   PARAGRAPH
+ */
+
+p {
+    margin-bottom: 15px;
+    font-size: 0.9rem;
+}
+
+/* 
+   HIGHLIGHT BOX
+ */
+
+.highlight {
+    background-color: #e6f2ff;
+    padding: 12px;
+    border-left: 4px solid #007acc;
+    font-style: italic;
+}
+
+/* 
+   TOOL CARDS
+*/
+
+.tool-card {
+    background-color: #ffffff;
+    padding: 18px;
+    margin-top: 15px;
+    border-radius: 5px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.tool-card h3 {
+    color: #1f8f3a;
+}
+
+/* 
+   TABLE
+*/
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 0.9rem;
+}
+
+thead {
+    background-color: #1f2f3f;
+    color: white;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #cccccc;
+    text-align: left;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* 
+   FOOTER
+ */
+
+footer {
+    background-color: #1f2f3f;
+    color: white;
     text-align: center;
-    padding: 10px 0;
+    padding: 20px;
+    margin-top: 50px;
+    font-size: 0.8rem;
 }
-
-nav ul li {
-    display: inline-block;
-    margin: 0 15px;
-}
-
